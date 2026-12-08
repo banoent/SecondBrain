@@ -1,2 +1,3 @@
 MySecondBrain
-##옵시디언
+
+#옵시디언
